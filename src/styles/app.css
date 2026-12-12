@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Sora", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: #F0FDFA;
+  --color-foreground: #134E4A;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #134E4A;
+  --color-primary: #06B6D4;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #CCFBF1;
+  --color-secondary-foreground: #134E4A;
+  --color-accent: #22D3EE;
+  --color-accent-foreground: #0F3D3A;
+  --color-muted: #E6FFFA;
+  --color-muted-foreground: #4B7A75;
+  --color-border: #B2E8E0;
+  --color-sidebar: #134E4A;
+  --color-sidebar-foreground: #F0FDFA;
+}
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-background: #071E1C;
+  --color-foreground: #E6FFFA;
+  --color-card: #0D2D2A;
+  --color-card-foreground: #E6FFFA;
+  --color-primary: #06B6D4;
+  --color-primary-foreground: #042F2E;
+  --color-secondary: #134E4A;
+  --color-secondary-foreground: #CCFBF1;
+  --color-accent: #22D3EE;
+  --color-accent-foreground: #042F2E;
+  --color-muted: #113935;
+  --color-muted-foreground: #8BD3CB;
+  --color-border: #1C544E;
+  --color-sidebar: #041917;
+  --color-sidebar-foreground: #E6FFFA;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading);
+}
